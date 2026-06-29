@@ -1,0 +1,31 @@
+body{
+    background-color: lightyellow;
+}
+
+h1{
+    color: blue;
+    background-color: aqua;
+    text-align: center;
+}
+
+h3{
+    color: red;
+}
+
+ol{
+    color: green;
+    font-size: 18px;
+}
+
+ul{
+    color: purple;
+    font-size: 18px;
+}
+
+li{
+    margin: 5px;
+}
+
+*{
+    font-family: Arial;
+}

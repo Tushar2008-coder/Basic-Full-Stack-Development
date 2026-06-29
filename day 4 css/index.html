@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Cards</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;   
+      height: 100vh;        
+    }
+   
+    .outer-box {
+      background: linear-gradient(to right, lightblue, purple);
+      padding: 50px;
+      border-radius: 20px;
+      display: flex;
+      gap: 50px;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      color: black;
+      width: 400px; 
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+    .card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%; /* circular profile picture */
+      margin-bottom: 15px;
+    }
+    .card h2 {
+      margin: 10px 0 5px;
+    }
+    .job {
+      color: green;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .passion {
+      margin: 10px 0;
+      font-style: italic;
+    }
+    hr {
+      border: 1px solid #ccc;
+      margin: 10px 0;
+    }
+    .skills {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 15px 0;
+    }
+    .skill-box {
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+      text-align: center;
+    }
+   
+    .skill-pink {
+      background: #ffccdd; 
+      color: darkred;      
+    }
+    .skill-green {
+      background: lightgreen;
+      color: darkgreen;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+   
+    .btn-pink {
+      background: pink;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: default; /* no click action */
+    }
+    .btn-outline-pink {
+      background: white;
+      color: pink;
+      border: 2px solid pink;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: default; /* no click action */
+    }
+    
+    .btn-green {
+      background: green;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: default; /* no click action */
+    }
+    .btn-outline-green {
+      background: white;
+      color: green;
+      border: 2px solid green;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: default; /* no click action */
+    }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    
+    <div class="card">
+      <img src="https://cdn.corenexis.com/f/3PBXlRRVFN8.jpg" alt="Profile 1">
+      <h2>Vansh Malik</h2>
+      <div class="job">Software Developer</div>
+      <div class="passion">Passionate about coding and web development</div>
+      <hr>
+      <div class="skills">
+        <div class="skill-box skill-pink">C++</div>
+        <div class="skill-box skill-pink">Java</div>
+        <div class="skill-box skill-pink">Python</div>
+        <div class="skill-box skill-pink">HTML</div>
+      </div>
+      <div class="buttons">
+        <button class="btn-pink">Contact</button>
+        <button class="btn-outline-pink">View Profile</button>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://cdn.corenexis.com/f/4Uv1njHIKVv.jpg" alt="Profile 2">61 
+      <h2>Rajat King</h2>
+      <div class="job">Backend Developer</div>
+      <div class="passion">Passionate about databases and server logic</div>
+      <hr>
+      <div class="skills">
+        <div class="skill-box skill-green">Node.js</div>
+        <div class="skill-box skill-green">MongoDB</div>
+        <div class="skill-box skill-green">Express</div>
+        <div class="skill-box skill-green">SQL</div>
+      </div>
+      <div class="buttons">
+        <button class="btn-green">Contact</button>
+        <button class="btn-outline-green">View Profile</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

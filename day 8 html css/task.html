@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JAAT Bikes</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+    
+
+        nav{
+            background:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 8%;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:30px;
+            cursor:pointer;
+        }
+
+        
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:70px 8%;
+            background:white;
+        }
+
+        .hero-text{
+            width:45%;
+        }
+
+        .hero-text h4{
+            color:gray;
+            margin-bottom:15px;
+        }
+
+        .hero-text h1{
+            font-size:55px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            margin-bottom:30px;
+            line-height:25px;
+        }
+
+        button{
+            padding:12px 25px;
+            background:black;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        .btn2{
+            background:white;
+            color:black;
+            border:1px solid black;
+            margin-left:10px;
+        }
+
+        .hero-img{
+            width:50%;
+        }
+
+        .hero-img img{
+            width:100%;
+            border-radius:20px;
+        }
+
+        
+
+        .category{
+            display:grid;
+            grid-template-columns:repeat(6,1fr);
+            gap:20px;
+            padding:50px 8%;
+        }
+
+        .box{
+            background:white;
+            text-align:center;
+            padding:35px;
+            border-radius:15px;
+            font-weight:bold;
+        }
+
+     
+
+        .about{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:70px 8%;
+            background:white;
+        }
+
+        .about img{
+            width:45%;
+            border-radius:20px;
+        }
+
+        .about-text{
+            width:45%;
+        }
+
+        .about-text h2{
+            margin-bottom:20px;
+        }
+
+        .about-text p{
+            line-height:28px;
+            margin-bottom:20px;
+        }
+
+        
+
+        .services{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:20px;
+            padding:60px 8%;
+        }
+
+        .card{
+            background:white;
+            text-align:center;
+            padding:40px;
+            border-radius:15px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+        }
+
+        
+
+        .testimonial{
+            background:white;
+            text-align:center;
+            padding:70px 8%;
+        }
+
+        .testimonial p{
+            margin-top:20px;
+            line-height:30px;
+        }
+
+        
+
+        .bikes{
+            padding:70px 8%;
+        }
+
+        .bikes h2{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .bike-box{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:25px;
+        }
+
+        .bike{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+        }
+
+        .bike img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .bike h3{
+            padding:20px;
+        }
+
+        
+
+        .faq{
+            padding:70px 8%;
+            background:white;
+        }
+
+        .faq h2{
+            margin-bottom:30px;
+        }
+
+        details{
+            background:#f4f4f4;
+            margin-bottom:15px;
+            padding:20px;
+            border-radius:10px;
+        }
+
+    
+
+        .newsletter{
+            text-align:center;
+            padding:60px;
+        }
+
+        .newsletter input{
+            padding:12px;
+            width:300px;
+            margin-top:20px;
+        }
+
+        
+
+        footer{
+            background:#111;
+            color:white;
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:30px;
+            padding:50px 8%;
+        }
+
+        footer p{
+            margin-top:15px;
+        }
+
+        
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+            }
+
+            nav ul{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            nav ul li{
+                margin:10px 0;
+            }
+
+            .hero,
+            .about{
+                flex-direction:column;
+            }
+
+            .hero-text,
+            .hero-img,
+            .about-text,
+            .about img{
+                width:100%;
+            }
+
+            .hero-text h1{
+                font-size:40px;
+            }
+
+            .category,
+            .services,
+            .bike-box,
+            footer{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">🏍 JAAT Bikes</div>
+
+    <ul>
+        <li>Home</li>
+        <li>Bikes</li>
+        <li>About</li>
+        <li>Gallery</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h4>PREMIUM SUPERBIKES</h4>
+
+        <h1>Ride Beyond The Limits.</h1>
+
+        <p>
+            Explore the world's fastest and most powerful motorcycles.
+            Built for speed, designed for passion.
+        </p>
+
+        <button>Shop Bikes</button>
+        <button class="btn2">Explore More</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900">
+    </div>
+
+</section>
+
+<section class="category">
+
+    <div class="box">Hayabusa</div>
+    <div class="box">Ninja H2R</div>
+    <div class="box">Panigale V4</div>
+    <div class="box">BMW S1000RR</div>
+    <div class="box">R1M</div>
+    <div class="box">Aprilia RSV4</div>
+
+</section>
+
+<section class="about">
+
+    <img src="https://images.unsplash.com/photo-1517846693594-1567da72af75?w=800">
+
+    <div class="about-text">
+        <h2>About JAAT Bikes</h2>
+
+        <p>
+            JAAT Bikes is dedicated to delivering premium superbikes and
+            hyperbikes to motorcycle enthusiasts. We combine performance,
+            luxury and cutting-edge engineering.
+        </p>
+
+        <button>Learn More</button>
+    </div>
+
+</section>
+
+<section class="services">
+
+    <div class="card">
+        <h3>Free Delivery</h3>
+        <p>Nationwide bike delivery service.</p>
+    </div>
+
+    <div class="card">
+        <h3>Secure Payment</h3>
+        <p>100% trusted payment methods.</p>
+    </div>
+
+    <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Professional customer support.</p>
+    </div>
+
+    <div class="card">
+        <h3>Easy Finance</h3>
+        <p>Flexible EMI and finance plans.</p>
+    </div>
+
+</section>
+
+<section class="testimonial">
+
+    <h2>Customer Review</h2>
+
+    <p>
+        "The Ninja H2R I bought from JAAT Bikes exceeded my expectations.
+        Amazing service and fast delivery."
+    </p>
+
+    <h3>- JAAT SAHAB</h3>
+
+</section>
+
+<section class="bikes">
+
+    <h2>Latest Hyperbikes</h2>
+
+    <div class="bike-box">
+
+        <div class="bike">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=500">
+            <h3>Suzuki Hayabusa</h3>
+        </div>
+
+        <div class="bike">
+            <img src="https://images.unsplash.com/photo-1558981285-6f0c94958bb6?w=500">
+            <h3>Kawasaki Ninja H2R</h3>
+        </div>
+
+        <div class="bike">
+            <img src="https://images.ctfassets.net/x7j9qwvpvr5s/2s3kj4g6msw5bXfZhibVSx/cede5036c75be62b142591c85c08b94a/2025-09-22_Panigale-V4-S-MY26-Model-Preview-1050x650.png">
+            <h3>Ducati Panigale V4</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>Do you provide EMI?</summary>
+        <p>Yes, EMI and finance options are available.</p>
+    </details>
+
+    <details>
+        <summary>Do you deliver across India?</summary>
+        <p>Yes, we deliver all over India.</p>
+    </details>
+
+    <details>
+        <summary>Can I customize my bike?</summary>
+        <p>Yes, selected bikes support customization.</p>
+    </details>
+
+</section>
+
+<section class="newsletter">
+
+    <h2>Join Our Riders Community</h2>
+
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+
+</section>
+
+<footer>
+
+    <div>
+        <h3>JAAT Bikes</h3>
+        <p>Premium Superbikes & Hyperbikes.</p>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <p>Home</p>
+        <p>Bikes</p>
+        <p>About</p>
+    </div>
+
+    <div>
+        <h3>Contact</h3>
+        <p>+91 99999 99999</p>
+        <p>info@jaatbikes.com</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

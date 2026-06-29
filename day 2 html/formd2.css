@@ -1,0 +1,40 @@
+body{
+    background-color: lightyellow;
+}
+
+h1{
+    color: blue;
+    background-color: aqua;
+    text-align: center;
+}
+
+h2{
+    color: red;
+    text-align: center;
+}
+
+label{
+    color: green;
+    font-size: 18px;
+}
+
+input{
+    border: 1px solid black;
+}
+
+textarea{
+    border: 1px solid black;
+}
+
+select{
+    border: 1px solid black;
+}
+
+button{
+    background-color: lightgreen;
+    color: black;
+}
+
+*{
+    font-family: Arial;
+}

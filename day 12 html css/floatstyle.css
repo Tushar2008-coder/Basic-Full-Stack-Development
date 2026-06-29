@@ -1,0 +1,23 @@
+
+.first{
+    background-color: pink;
+    float: left;
+}
+
+.two{
+    background-color: lightblue;
+    float: right;
+}
+
+img{
+    float: left;
+    padding: 20px;
+}
+
+
+footer{
+    background-color: lightgreen;
+    clear: both;
+    text-align: center;
+    padding: 20px;
+}

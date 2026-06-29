@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    margin: 20px;
+}
+
+nav{
+    background-color: navy;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+
+
+form{
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+input,select{
+    width: 100%;
+    padding: 8px;
+}

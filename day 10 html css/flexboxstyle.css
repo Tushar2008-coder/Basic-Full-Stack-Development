@@ -1,0 +1,27 @@
+body{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-direction: column;     
+    height: 100vh;       
+}
+h1{
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 400px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}   
+
+.article{
+    background-color: rgb(21, 133, 170);
+    padding: 20px;
+    width: 400px;
+
+}

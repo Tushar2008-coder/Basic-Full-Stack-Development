@@ -1,0 +1,56 @@
+body{
+    background-color: lightyellow;
+}
+
+h1{
+    color: blue;
+    background-color: aqua;
+    text-align: center;
+}
+
+h2{
+    color: red;
+}
+
+p{
+    color: black;
+    font-size: 18px;
+}
+
+table{
+    width: 100%;
+}
+
+th{
+    background-color: lightgreen;
+    color: black;
+}
+
+td{
+    color: black;
+}
+
+img{
+    border: 2px solid black;
+}
+
+ul{
+    color: green;
+}
+
+button{
+    background-color: lightblue;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+hr{
+    border: 1px solid gray;
+}
+
+*{
+    font-family: Arial;
+}

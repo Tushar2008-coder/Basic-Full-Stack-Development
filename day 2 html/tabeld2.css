@@ -1,0 +1,26 @@
+body{
+    background-color:pink;
+    text-align: center;
+}
+
+h1{
+    color: blue;
+    background-color: lightgreen;
+}
+
+table{
+    margin: auto;
+}
+
+th{
+    background-color: aqua;
+    color: red;
+}
+
+td{
+    color: black;
+}
+
+*{
+    font-family: Arial;
+}

@@ -1,0 +1,55 @@
+body{
+   
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 319px) and (max-width: 480px){
+
+    
+
+    .box{
+        background-color: darkorange;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 1200px){
+
+   
+
+    .box{
+        background-color: lightgreen;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1600px){
+
+    
+
+    .box{
+        background-color: rgb(128, 2, 2);
+    }
+}
+
+@media (min-width: 1601px){
+
+    
+
+    .box{
+        background-color: lightyellow;
+    }
+}

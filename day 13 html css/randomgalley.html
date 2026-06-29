@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Random Gallery</title>
+    <style>
+
+
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f0f0f0;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="gallery">
+            <img src="https://picsum.photos/id/237/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/238/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/239/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/240/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/241/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/242/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/243/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/244/200/300">
+        </div>
+        <div class="gallery">
+            <img src="https://picsum.photos/id/245/200/300">    
+        </div>
+    </div>
+
+</body>
+</html>

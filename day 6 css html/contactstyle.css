@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    margin: 20px;
+}
+
+nav{
+    background-color: navy;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+
+
+p{
+    font-size: 18px;
+}

@@ -1,0 +1,57 @@
+body{
+    background-color:#111827;
+    font-family:Arial, sans-serif;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+}
+
+table{
+    width:110%;
+    border-collapse:collapse;
+    background:#1f2937;
+}
+
+th{
+    text-align:left;
+    padding:15px;
+    color:#9ca3af;
+    border-bottom:1px solid #374151;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #374151;
+}
+
+.completed{
+    color:green;
+    font-weight:bold;
+}
+
+.pending{
+    color:orange;
+    font-weight:bold;
+}
+
+.progress{
+    color:blue;
+    font-weight:bold;
+}
+
+.cancelled{
+    color:red;
+    font-weight:bold;
+}   
+
+tr:hover{
+    background-color: #2d3748;
+    cursor: pointer;
+}
+
+th{
+    cursor: text;
+}

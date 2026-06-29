@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading Icon</title>
+  <style>
+    body {
+      
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f0eaea;
+      color: #1a0202;
+      
+    }
+
+    
+
+    .loader {
+      width: 80px;
+      height: 80px;
+      border: 10px solid rgba(209, 15, 167, 0.2);
+      border-top-color: #3c1dba;
+      border-radius: 50%;
+      animation: spin 5s linear infinite;
+      margin: 0 auto 20px;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .loading-text {
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      
+    }
+  </style>
+</head>
+<body>
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+    <div class="loading-text">Loading...😘</div>
+  </div>
+</body>
+</html>

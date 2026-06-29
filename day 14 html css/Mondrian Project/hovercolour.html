@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Card</title>
+  <style>
+   
+    body {
+      font-family: Arial, sans-serif;
+      background: #74a4ed;
+     
+    }
+
+    
+    .card {
+      background: #dd8080;
+      width: 400px;
+      margin: 80px auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      text-align: center;
+   
+     
+    }
+
+   
+    .card:hover {
+    
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+
+    
+
+  
+    .card input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .card button {
+      background: linear-gradient(45deg, #ff6b6b, #f06595);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      
+    }
+
+    .card button:hover {
+      background: linear-gradient(45deg, #845ef7, #5c7cfa);
+      transform: scale(1.1);
+    }
+
+  
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInText {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Welcome to My Card</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
